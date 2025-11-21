@@ -1,0 +1,27 @@
+=== QUALITY CONTROL SUMMARY ===
+Number of genes: 57736
+Number of samples: 285
+Total read counts: 595962829
+Missing values: 0
+
+=== SAMPLE BREAKDOWN ===
+Healthy samples: 54
+Cancer samples: 165
+Unknown samples: 66
+
+=== COUNT DISTRIBUTION ===
+Min: 0
+1st Qu: 0
+Median: 0
+Mean: 36.22
+3rd Qu: 0
+Max: 1047567
+
+=== BIOLOGICAL CONTEXT ===
+Tumor-educated platelets (TEPs) are blood platelets that have been
+'educated' by circulating tumor-derived biomolecules. This education
+process alters platelet RNA profiles, making them valuable for:
+- Non-invasive cancer detection
+- Tumor classification
+- Treatment monitoring
+- Understanding cancer-platelet interactions
